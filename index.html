@@ -6965,6 +6965,9 @@ body.quiz-active > :not(#prelp-quiz):not(script):not(style) { visibility: hidden
   height: auto;
   margin: 22px auto 4px;
 }
+.members-hero-img--app { max-width: 320px; margin-bottom: 14px; filter: drop-shadow(0 24px 48px rgba(0,0,0,.45)); }
+.members-caption { color: var(--muted); font-size: .95rem; line-height: 1.55; max-width: 560px; margin: 0 auto 6px; }
+@media (max-width: 600px) { .members-hero-img--app { max-width: 240px; } }
 
 /* ── RESPONSIVIDADE / PROTEÇÃO CONTRA OVERFLOW ── */
 html, body { width: 100%; max-width: 100%; }
@@ -7241,21 +7244,21 @@ body { overflow-wrap: anywhere; }
     </div>
     <div class="pillars-grid">
       <div class="pillar-card fade">
-        <div class="pillar-img pillar-img-wide pillar-img-fill"><img src="images/014-d3kyiqsj1s9mpn7z6n429moawr4t.avif" alt="Módulo do Flow" loading="lazy" decoding="async" width="768" height="432"></div>
+        <div class="pillar-img pillar-img-wide pillar-img-fill"><img src="images/pillar-flow.webp" alt="Módulo do Flow" loading="lazy" decoding="async" width="1920" height="1080"></div>
         <div class="pillar-body">
           <h3>Módulo do Flow</h3>
           <p>Trabalhe foco, respiração e visualização para entrar mais presente no jogo, recuperar a atenção depois do erro e parar de disputar cada lance com a própria cabeça.</p>
         </div>
       </div>
       <div class="pillar-card fade">
-        <div class="pillar-img pillar-img-wide"><img src="images/015-53sjucr1axgftx80oosbswrgrhwg.avif" alt="Módulo da Fáscia" loading="lazy" decoding="async" width="864" height="432"></div>
+        <div class="pillar-img pillar-img-wide"><img src="images/pillar-fascia.webp" alt="Módulo da Fáscia" loading="lazy" decoding="async" width="1920" height="1080"></div>
         <div class="pillar-body">
           <h3>Módulo da Fáscia</h3>
           <p>Use exercícios de mobilidade, elasticidade e coordenação para trabalhar qualidade de movimento, amplitude e controle corporal.</p>
         </div>
       </div>
       <div class="pillar-card fade">
-        <div class="pillar-img pillar-img-wide pillar-img-fill"><img src="images/016-1abqcjt286j6v9a475qoxeuuxuwz.avif" alt="Módulo do Instinto" loading="lazy" decoding="async" width="768" height="432"></div>
+        <div class="pillar-img pillar-img-wide pillar-img-fill"><img src="images/pillar-instinto.webp" alt="Módulo do Instinto" loading="lazy" decoding="async" width="1920" height="1080"></div>
         <div class="pillar-body">
           <h3>Módulo do Instinto</h3>
           <p>Treine leitura e reação em situações mais parecidas com o jogo, para depender menos de movimento decorado quando o defensor, o espaço e a pressão mudam.</p>
@@ -7278,7 +7281,7 @@ body { overflow-wrap: anywhere; }
     </div>
 <div class="form-grid">
       <div class="form-card module-card fade">
-        <div class="form-card-img"><img src="images/module-comece-aqui.webp" alt="Módulo Comece Aqui" loading="lazy" decoding="async" width="1460" height="752"></div>
+        <div class="form-card-img"><img src="images/module-comece-aqui.webp" alt="Módulo Comece Aqui" loading="lazy" decoding="async" width="1920" height="1080"></div>
         <div class="form-card-body">
           <h4>Comece Aqui</h4>
           <p class="form-card-description">Comece identificando o que mais limita seu jogo hoje e transforme isso em uma prioridade clara para as próximas semanas.</p>
@@ -7286,7 +7289,7 @@ body { overflow-wrap: anywhere; }
         </div>
       </div>
       <div class="form-card module-card fade">
-        <div class="form-card-img"><img src="images/module-dominio-bola.webp" alt="Módulo Domínio da Bola" loading="lazy" decoding="async" width="1460" height="752"></div>
+        <div class="form-card-img"><img src="images/module-dominio-bola.webp" alt="Módulo Domínio da Bola" loading="lazy" decoding="async" width="1920" height="1080"></div>
         <div class="form-card-body">
           <h4>Domínio da Bola</h4>
           <p class="form-card-description">Treine primeiro toque e domínio para receber pressionado sem precisar rifar a bola ou gastar dois toques só para se organizar.</p>
@@ -7294,7 +7297,7 @@ body { overflow-wrap: anywhere; }
         </div>
       </div>
       <div class="form-card module-card fade">
-        <div class="form-card-img"><img src="images/module-instinto-1x1.webp" alt="Módulo Instinto & 1x1" loading="lazy" decoding="async" width="1460" height="752"></div>
+        <div class="form-card-img"><img src="images/module-instinto-1x1.webp" alt="Módulo Instinto & 1x1" loading="lazy" decoding="async" width="1920" height="1080"></div>
         <div class="form-card-body">
           <h4>Instinto & 1x1</h4>
           <p class="form-card-description">Pare de decorar dez dribles. Aprenda a ler o defensor, proteger a bola e escolher a mudança de direção que faz sentido naquele 1x1.</p>
@@ -7302,7 +7305,7 @@ body { overflow-wrap: anywhere; }
         </div>
       </div>
       <div class="form-card module-card fade">
-        <div class="form-card-img"><img src="images/module-inteligencia-jogo.webp" alt="Módulo Inteligência de Jogo" loading="lazy" decoding="async" width="1460" height="752"></div>
+        <div class="form-card-img"><img src="images/module-inteligencia-jogo.webp" alt="Módulo Inteligência de Jogo" loading="lazy" decoding="async" width="1920" height="1080"></div>
         <div class="form-card-body">
           <h4>Inteligência de Jogo</h4>
           <p class="form-card-description">Treine leitura de espaço e posicionamento para chegar na bola já sabendo mais do que fazer com ela.</p>
@@ -7310,7 +7313,7 @@ body { overflow-wrap: anywhere; }
         </div>
       </div>
       <div class="form-card module-card fade">
-        <div class="form-card-img"><img src="images/module-finalizacao-ataque.webp" alt="Módulo Finalização & Ataque" loading="lazy" decoding="async" width="1460" height="752"></div>
+        <div class="form-card-img"><img src="images/module-finalizacao-ataque.webp" alt="Módulo Finalização & Ataque" loading="lazy" decoding="async" width="1920" height="1080"></div>
         <div class="form-card-body">
           <h4>Finalização & Ataque</h4>
           <p class="form-card-description">Organize mecânica, escolha e confiança para chegar no último terço com mais clareza sobre quando chutar, conduzir ou soltar a bola.</p>
@@ -7318,7 +7321,7 @@ body { overflow-wrap: anywhere; }
         </div>
       </div>
       <div class="form-card module-card fade">
-        <div class="form-card-img"><img src="images/module-fisico-jogador.webp" alt="Módulo Físico de Jogador" loading="lazy" decoding="async" width="1460" height="752"></div>
+        <div class="form-card-img"><img src="images/module-fisico-jogador.webp" alt="Módulo Físico de Jogador" loading="lazy" decoding="async" width="1920" height="1080"></div>
         <div class="form-card-body">
           <h4>Físico de Jogador</h4>
           <p class="form-card-description">Trabalhe aceleração, potência, mobilidade e resistência pensando nas ações que se repetem durante uma partida.</p>
@@ -7326,7 +7329,7 @@ body { overflow-wrap: anywhere; }
         </div>
       </div>
       <div class="form-card module-card fade">
-        <div class="form-card-img"><img src="images/module-mentalidade-flow.webp" alt="Módulo Mentalidade & Flow" loading="lazy" decoding="async" width="1460" height="752"></div>
+        <div class="form-card-img"><img src="images/module-mentalidade-flow.webp" alt="Módulo Mentalidade & Flow" loading="lazy" decoding="async" width="1920" height="1080"></div>
         <div class="form-card-body">
           <h4>Mentalidade & Flow</h4>
           <p class="form-card-description">Aprenda a voltar para o jogo depois de errar, controlar a ansiedade e manter a atenção na próxima ação em vez da jogada que já passou.</p>
@@ -7334,7 +7337,7 @@ body { overflow-wrap: anywhere; }
         </div>
       </div>
       <div class="form-card module-card fade">
-        <div class="form-card-img"><img src="images/module-rotina-atleta.webp" alt="Módulo Rotina de Atleta" loading="lazy" decoding="async" width="1460" height="752"></div>
+        <div class="form-card-img"><img src="images/module-rotina-atleta.webp" alt="Módulo Rotina de Atleta" loading="lazy" decoding="async" width="1920" height="1080"></div>
         <div class="form-card-body">
           <h4>Rotina de Atleta</h4>
           <p class="form-card-description">Coloque ordem no que acontece fora das quatro linhas: rotina, preparação, peneiras, carreira, alimentação e pré-jogo.</p>
@@ -7355,7 +7358,8 @@ body { overflow-wrap: anywhere; }
     <div class="section-left">
       <div class="sec-tag">Sem surpresa depois da compra</div>
       <h2 class="sec-title"><strong>É aqui que você para de pular de vídeo em vídeo.</strong></h2>
-      <img class="members-hero-img" src="https://i.imgur.com/kPhdyOk.jpeg" alt="Área de membros" loading="lazy" decoding="async">
+      <img class="members-hero-img members-hero-img--app" src="images/app-mockup.webp" alt="Aplicativo da Fórmula dos Prós com os módulos de treino" loading="lazy" decoding="async" width="742" height="1000">
+      <p class="members-caption">Aplicativo próprio para iOS e Android: você abre, vê exatamente de onde parou e leva o treino no bolso — para o campo, a academia ou o quintal de casa.</p>
       <p class="members-sub">A área de membros organiza os módulos, aulas e materiais para você entrar sabendo onde continuar — em vez de abrir uma pasta enorme e escolher qualquer treino.</p>
       <div style="text-align:center; margin-top:32px;">
         <a href="#pricing" class="btn btn-sm">QUERO ENTRAR NA FÓRMULA →</a>
